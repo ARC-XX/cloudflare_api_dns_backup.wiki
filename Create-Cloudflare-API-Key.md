@@ -8,11 +8,11 @@ Then a drop down menu should appear, click on "My Profile".
 
 On the left click on the "API Token" menu option.
 
-Now in the middle of the Side you should see "API Tokens" and a create Token button click on the create Button.
+Now in the middle of the Side you should see "API Tokens" and a create Token button click on the "create" Button.
 
 ![grafik](https://github.com/ARC-XX/cloudflare_api_dns_backup/assets/76841018/48acbf14-2109-4d1a-9e1e-040b6dfd8644)
 
-Now you can choose from a API Token template or create a custom Template.
+Now you can choose from a "API Token template" or create a "custom Template".
 
 For ease of use we choose the "Edit zone DNS" template.
 
