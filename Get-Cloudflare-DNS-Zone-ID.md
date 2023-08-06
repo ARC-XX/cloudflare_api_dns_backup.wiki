@@ -1,5 +1,3 @@
-# Get Cloudflare DNS Zone ID
-
 First Login into your Cloudflare Account.
 
 You should Land on your "Dashboard", where your Cloudflare DNS Zones are shown.
