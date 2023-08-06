@@ -34,6 +34,4 @@ You can only see the Token here and never again after you close the Windows, so 
 
 ![grafik](https://github.com/ARC-XX/cloudflare_api_dns_backup/assets/76841018/a1cc1c0d-92b3-4fcf-8371-76917f600d61)
 
-
-
-
+Now you created your API Token and can add it to your Bash script.
